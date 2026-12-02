@@ -8,6 +8,16 @@ repo_url = "https://github.com/zehengl/ez-address-parser"
 minify_html = true
 minify_css = true
 
+[project.plugins.glightbox]
+auto = true
+auto_caption = false
+caption_position = "bottom"
+
+[project.plugins.git-revision-date-localized]
+type = "timeago"
+enable_creation_date = true
+fallback_to_build_date = true
+
 [project.theme]
 variant = "classic"
 favicon = "https://raw.githubusercontent.com/zehengl/ez-address-parser/refs/heads/main/logo.png"
@@ -18,6 +28,7 @@ features = [
   "navigation.top",
   "navigation.tabs",
   "navigation.footer",
+  "content.code.copy",
 ]
 
 [[project.theme.palette]]
